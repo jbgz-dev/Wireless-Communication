@@ -1,0 +1,108 @@
+[
+  {
+    "case": "cold start with no AP",
+    "bssid_rssi": {},
+    "previous_floor": null,
+    "expected": {
+      "status": "waiting",
+      "floor": null,
+      "zone": null,
+      "known_aps": 0,
+      "is_new_estimate": false,
+      "reason": "low_known_aps"
+    }
+  },
+  {
+    "case": "empty callback after 5F",
+    "bssid_rssi": {},
+    "previous_floor": 5,
+    "expected": {
+      "status": "held",
+      "floor": 5,
+      "zone": null,
+      "known_aps": 0,
+      "is_new_estimate": false,
+      "reason": "low_known_aps"
+    }
+  },
+  {
+    "case": "STAIRS with enough AP but weak floor vote",
+    "bssid_rssi": {
+      "7f:9d:ef:37:a4:7c": -70.0,
+      "71:d2:08:f3:12:b5": -71.0,
+      "23:f1:2f:e7:40:f2": -71.0,
+      "74:a2:fb:d1:13:e2": -71.0,
+      "af:d1:fa:72:b3:5f": -73.0,
+      "37:7e:84:70:1f:e4": -75.0,
+      "cd:60:c3:c1:1e:f0": -78.0,
+      "bb:2b:a3:b3:3b:a6": -85.0,
+      "52:e9:5a:d1:05:99": -86.0,
+      "71:54:8a:45:e5:b1": -86.0,
+      "9b:96:d7:d2:67:c3": -86.0,
+      "57:ab:34:31:c5:b7": -86.0,
+      "db:2e:b5:1e:87:b6": -86.0,
+      "92:61:d2:7d:10:fb": -87.0,
+      "d3:ac:41:b9:58:70": -87.0,
+      "08:29:53:07:65:36": -88.0,
+      "cd:7c:77:2d:cb:39": -89.0,
+      "d6:47:08:2d:9d:82": -89.0,
+      "41:fb:06:e6:81:56": -89.0,
+      "e9:81:af:12:45:19": -90.0,
+      "29:c8:9a:30:d7:75": -91.0,
+      "eb:0c:69:f6:52:40": -91.0,
+      "d5:f1:e0:53:06:f4": -91.0,
+      "21:bc:43:84:3d:8b": -91.0,
+      "c4:a6:6f:75:5b:7a": -96.0,
+      "9f:05:0f:0a:76:a3": -96.0
+    },
+    "previous_floor": 5,
+    "expected": {
+      "status": "held",
+      "floor": 5,
+      "zone": null,
+      "known_aps": 16,
+      "is_new_estimate": false,
+      "reason": "low_floor_vote",
+      "floor_vote_score": 0.43643406508925076
+    }
+  },
+  {
+    "case": "fresh scan resumes updates",
+    "bssid_rssi": {
+      "82:11:89:fb:91:b8": -66.0,
+      "00:01:fa:ff:7f:1d": -67.0,
+      "b4:0d:21:fb:26:7d": -67.0,
+      "5d:1e:b6:74:be:82": -68.0,
+      "a4:25:7b:cb:34:f3": -68.0,
+      "30:e1:34:17:20:69": -70.0,
+      "77:15:5f:13:51:df": -76.0,
+      "c6:39:09:f6:d2:e0": -77.0,
+      "58:1f:c5:43:9e:5d": -77.0,
+      "e7:da:ef:10:9b:dc": -77.0,
+      "ec:15:ff:bd:ca:63": -78.0,
+      "70:0d:9f:0f:2f:a9": -78.0,
+      "3d:ea:ea:41:85:2e": -79.0,
+      "ee:f4:20:4d:2d:42": -80.0,
+      "e6:df:1b:37:16:0c": -80.0,
+      "4d:e4:ba:26:fd:b1": -80.0,
+      "3b:1b:7f:91:83:0b": -82.0,
+      "0a:0b:8a:ab:7a:b7": -82.0,
+      "81:a5:ee:c4:51:9f": -82.0,
+      "a1:80:be:f3:f6:1e": -83.0,
+      "02:88:d7:15:83:17": -83.0,
+      "3a:73:d9:59:a0:94": -83.0,
+      "21:9b:4a:98:c4:94": -83.0,
+      "e0:6c:b8:96:95:49": -83.0
+    },
+    "previous_floor": 5,
+    "expected": {
+      "status": "ok",
+      "known_aps": 21,
+      "floor": 2,
+      "floor_vote_score": 0.7969413954781599,
+      "zone": "Middle",
+      "zone_vote_score": 0.5091581906846355,
+      "is_new_estimate": true
+    }
+  }
+]

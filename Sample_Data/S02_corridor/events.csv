@@ -1,0 +1,11 @@
+t_wall_ms,t_elapsed_ms,event,value
+1767229200013,0,session_start,walk
+1767229200013,0,node_reached,"{""mark_id"":1,""node_id"":""A"",""node_index"":1,""route_id"":""TW01""}"
+1767229211371,11358,node_reached,"{""mark_id"":2,""node_id"":""B"",""node_index"":2,""route_id"":""TW01""}"
+1767229225847,25834,node_reached,"{""mark_id"":3,""node_id"":""C"",""node_index"":3,""route_id"":""TW01""}"
+1767229240745,40732,node_reached,"{""mark_id"":4,""node_id"":""D"",""node_index"":4,""route_id"":""TW01""}"
+1767229256249,56236,node_reached,"{""mark_id"":5,""node_id"":""E"",""node_index"":5,""route_id"":""TW01""}"
+1767229270020,70007,node_reached,"{""mark_id"":6,""node_id"":""F"",""node_index"":6,""route_id"":""TW01""}"
+1767229281154,81141,node_reached,"{""mark_id"":7,""node_id"":""J"",""node_index"":7,""route_id"":""TW01""}"
+1767229293454,93441,node_reached,"{""mark_id"":8,""node_id"":""H"",""node_index"":8,""route_id"":""TW01""}"
+1767229296326,96313,session_stop,complete

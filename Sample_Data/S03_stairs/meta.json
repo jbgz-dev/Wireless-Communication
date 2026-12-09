@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "session_id": "S03_stairs",
+  "status": "complete",
+  "start_wall_ms": 1767232800000,
+  "start_local": "2026-01-01T02:00:00+00:00",
+  "timezone": "UTC",
+  "end_wall_ms": 1767232858115,
+  "labels": {
+    "building": "T8",
+    "floor": 4,
+    "zone": "ST03",
+    "point_id": "",
+    "mode": "transition",
+    "orientation": "free",
+    "posture": "hand_flat",
+    "target_scans": 0,
+    "to_floor": 5,
+    "method": "stairs"
+  },
+  "env_at_start": {
+    "location_on": true,
+    "wifi_on": true,
+    "bluetooth_on": true,
+    "wifi_throttled": false,
+    "missing_permissions": ""
+  },
+  "stats": {
+    "duration_s": 58.115,
+    "wifi_scans": 41,
+    "wifi_scans_fresh": 41,
+    "wifi_scan_rejected": 0,
+    "wifi_scan_requests": 38,
+    "wifi_results_not_updated": 0,
+    "wifi_mean_fresh_interval_s": 1.40365,
+    "ble_packets": 76,
+    "ble_unique_devices": 22,
+    "cell_samples": 29,
+    "sensor_events": 42095,
+    "mean_azimuth_deg": 245.9225675884975
+  }
+}

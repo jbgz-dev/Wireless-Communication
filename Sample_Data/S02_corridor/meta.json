@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "session_id": "S02_corridor",
+  "status": "complete",
+  "start_wall_ms": 1767229200000,
+  "start_local": "2026-01-01T01:00:00+00:00",
+  "timezone": "UTC",
+  "end_wall_ms": 1767229296360,
+  "labels": {
+    "building": "T8",
+    "floor": 4,
+    "zone": "",
+    "point_id": "TW01",
+    "mode": "walk",
+    "orientation": "free",
+    "posture": "hand_flat",
+    "target_scans": 0,
+    "walk_direction": "forward"
+  },
+  "env_at_start": {
+    "location_on": true,
+    "wifi_on": true,
+    "bluetooth_on": true,
+    "wifi_throttled": false,
+    "missing_permissions": ""
+  },
+  "stats": {
+    "duration_s": 96.36,
+    "wifi_scans": 63,
+    "wifi_scans_fresh": 63,
+    "wifi_scan_rejected": 0,
+    "wifi_scan_requests": 63,
+    "wifi_results_not_updated": 0,
+    "wifi_mean_fresh_interval_s": 1.5341129032258063,
+    "ble_packets": 7233,
+    "ble_unique_devices": 477,
+    "cell_samples": 48,
+    "sensor_events": 68118,
+    "mean_azimuth_deg": 99.40798484843515
+  },
+  "walk": {
+    "route_id": "TW01",
+    "direction": "forward",
+    "nodes_expected": 8,
+    "nodes_recorded": 8,
+    "route_complete": true,
+    "wifi_sufficient": true
+  }
+}

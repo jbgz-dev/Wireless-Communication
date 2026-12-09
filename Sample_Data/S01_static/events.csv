@@ -1,0 +1,3 @@
+t_wall_ms,t_elapsed_ms,event,value
+1767225600005,0,session_start,static
+1767225642152,42148,session_stop,complete

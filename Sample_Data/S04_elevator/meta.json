@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "session_id": "S04_elevator",
+  "status": "complete",
+  "start_wall_ms": 1767236400000,
+  "start_local": "2026-01-01T03:00:00+00:00",
+  "timezone": "UTC",
+  "end_wall_ms": 1767236472338,
+  "labels": {
+    "building": "T8",
+    "floor": 2,
+    "zone": "EL01",
+    "point_id": "",
+    "mode": "transition",
+    "orientation": "free",
+    "posture": "hand_flat",
+    "target_scans": 0,
+    "to_floor": 6,
+    "method": "elevator"
+  },
+  "env_at_start": {
+    "location_on": true,
+    "wifi_on": true,
+    "bluetooth_on": true,
+    "wifi_throttled": false,
+    "missing_permissions": ""
+  },
+  "stats": {
+    "duration_s": 72.338,
+    "wifi_scans": 48,
+    "wifi_scans_fresh": 47,
+    "wifi_scan_rejected": 0,
+    "wifi_scan_requests": 45,
+    "wifi_results_not_updated": 1,
+    "wifi_mean_fresh_interval_s": 1.548913043478261,
+    "ble_packets": 66,
+    "ble_unique_devices": 35,
+    "cell_samples": 36,
+    "sensor_events": 51095,
+    "mean_azimuth_deg": 77.27099875113146
+  }
+}

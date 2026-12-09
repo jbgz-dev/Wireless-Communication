@@ -1,0 +1,7 @@
+t_wall_ms,t_elapsed_ms,event,value
+1767232800010,0,session_start,transition
+1767232800087,77,still_before_start,4
+1767232812560,12551,move_start,4->5:stairs
+1767232822994,22985,floor_passed,5
+1767232837580,37570,move_end,5
+1767232858089,58079,session_stop,complete

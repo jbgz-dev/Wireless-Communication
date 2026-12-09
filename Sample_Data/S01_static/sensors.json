@@ -1,0 +1,74 @@
+[
+  {
+    "name": "acc",
+    "resolution": 0.004785645287483931,
+    "max_range": 156.90640258789062,
+    "min_delay_us": 2500
+  },
+  {
+    "name": "lin_acc",
+    "resolution": 0.009999999776482582,
+    "max_range": 156.91000366210938,
+    "min_delay_us": 5000
+  },
+  {
+    "name": "gravity",
+    "resolution": 0.009999999776482582,
+    "max_range": 156.91000366210938,
+    "min_delay_us": 5000
+  },
+  {
+    "name": "gyro",
+    "resolution": 0.0010652636410668492,
+    "max_range": 34.906558990478516,
+    "min_delay_us": 2500
+  },
+  {
+    "name": "mag",
+    "resolution": 0.10000000149011612,
+    "max_range": 3000,
+    "min_delay_us": 10000
+  },
+  {
+    "name": "mag_uncal",
+    "resolution": 0.10000000149011612,
+    "max_range": 3000,
+    "min_delay_us": 10000
+  },
+  {
+    "name": "rot_vec",
+    "resolution": 0.009999999776482582,
+    "max_range": 1,
+    "min_delay_us": 5000
+  },
+  {
+    "name": "game_rot_vec",
+    "resolution": 0.009999999776482582,
+    "max_range": 1,
+    "min_delay_us": 5000
+  },
+  {
+    "name": "light",
+    "resolution": 0.009999999776482582,
+    "max_range": 1,
+    "min_delay_us": 0
+  },
+  {
+    "name": "proximity",
+    "resolution": 1,
+    "max_range": 5,
+    "min_delay_us": 200000
+  },
+  {
+    "name": "step_detector",
+    "resolution": 1,
+    "max_range": 1,
+    "min_delay_us": 0
+  },
+  {
+    "name": "step_counter",
+    "resolution": 1,
+    "max_range": 4294967296,
+    "min_delay_us": 0
+  }
+]

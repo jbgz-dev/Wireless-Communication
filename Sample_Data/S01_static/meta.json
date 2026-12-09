@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "session_id": "S01_static",
+  "status": "complete",
+  "start_wall_ms": 1767225600000,
+  "start_local": "2026-01-01T00:00:00+00:00",
+  "timezone": "UTC",
+  "end_wall_ms": 1767225642211,
+  "labels": {
+    "building": "T8",
+    "floor": 3,
+    "zone": "A",
+    "point_id": "T8-F3-A-TS01",
+    "mode": "static",
+    "orientation": "N",
+    "posture": "hand_flat",
+    "target_scans": 10
+  },
+  "env_at_start": {
+    "location_on": true,
+    "wifi_on": true,
+    "bluetooth_on": true,
+    "wifi_throttled": false,
+    "missing_permissions": ""
+  },
+  "stats": {
+    "duration_s": 42.211,
+    "wifi_scans": 10,
+    "wifi_scans_fresh": 10,
+    "wifi_scan_rejected": 0,
+    "wifi_scan_requests": 10,
+    "wifi_results_not_updated": 0,
+    "wifi_mean_fresh_interval_s": 4.218444444444445,
+    "ble_packets": 7367,
+    "ble_unique_devices": 309,
+    "cell_samples": 21,
+    "sensor_events": 16866,
+    "mean_azimuth_deg": 359.1186245367752
+  }
+}

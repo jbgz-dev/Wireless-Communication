@@ -4,5 +4,4 @@ local.properties
 .idea/
 .DS_Store
 __pycache__/
-* 2.*
 *.apk
